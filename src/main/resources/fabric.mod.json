@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "testmod",
+  "version": "${version}",
+  "name": "Test Mod",
+  "description": "Простой тестовый мод с жезлом подбрасывания.",
+  "authors": ["Me"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.testmod.TestMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
